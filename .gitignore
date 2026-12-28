@@ -1,0 +1,5 @@
+r4.2/
+answers/
+data/
+*.csv
+.ipynb_checkpoints/
