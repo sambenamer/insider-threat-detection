@@ -8,7 +8,6 @@ FILES IN THIS SUBMISSION
 Dataset_understaning_Sammy_Noman_NB1.ipynb   Notebook 1: builds the features and labels from the raw logs
 Model_training_Sammy_Noman2_NB2.ipynb        Notebook 2: trains and evaluates the four models
 user_features_labeled.csv                    Output of Notebook 1 (1,000 users x 27 columns, includes the label)
-Report (.docx)                               Written report
 
 Notebook 2 only needs user_features_labeled.csv, so it can be run on its own (Option A).
 Notebook 1 is only needed to reproduce that CSV from the raw CERT files (Option B).
